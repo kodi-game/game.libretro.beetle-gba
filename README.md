@@ -6,7 +6,7 @@ Beetle GBA is a fork of Mednafen's GBA core for the libretro project.
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
